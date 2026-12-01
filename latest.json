@@ -1,5 +1,16 @@
 {
  "v": 1,
- "tools": {},
- "updated": 1795339449705
+ "tools": {
+  "affiliate": {
+   "version": "20261201-1453",
+   "notes": "Thêm: ✨ Tạo người mẫu AI đẹp (gpt-image-2, prompt ẩn); chọn AI vẽ mặt người mẫu trong Cài đặt; đăng kênh bằng profile GenLogin; proxy riêng cho từng Chrome kênh/tài khoản",
+   "file_name": "affiliate_update_20261201-1453.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261201-1453/affiliate_update_20261201-1453.zip",
+   "sha256": "674237a6da113e62e9b34a7209299868fd9e957c15cf3b7b957f9d97c49b90d6",
+   "size": 865208,
+   "mandatory": false,
+   "s": "EbvhqZ5-oXwNxiVZfaPjqa4RKdE3K6vkd6fhwjT1AIf5s-PQNsbLuPkqCbjL5P24Jg7VWd01vChzZnqNKDqIDw"
+  }
+ },
+ "updated": 1796111613586
 }
