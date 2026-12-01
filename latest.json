@@ -2,15 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261201-1453",
-   "notes": "Thêm: ✨ Tạo người mẫu AI đẹp (gpt-image-2, prompt ẩn); chọn AI vẽ mặt người mẫu trong Cài đặt; đăng kênh bằng profile GenLogin; proxy riêng cho từng Chrome kênh/tài khoản",
-   "file_name": "affiliate_update_20261201-1453.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261201-1453/affiliate_update_20261201-1453.zip",
-   "sha256": "674237a6da113e62e9b34a7209299868fd9e957c15cf3b7b957f9d97c49b90d6",
-   "size": 865208,
+   "version": "20261201-1619",
+   "notes": "Update 1.1.1: Tạo người mẫu AI đẹp (gpt-image-2, prompt ẩn); AI vẽ mặt chọn Muse/gpt-image-2/người mẫu đẹp; kênh mở bằng profile GenLogin; proxy riêng từng kênh/tài khoản Chrome; đặt tên bản cập nhật",
+   "file_name": "affiliate_update_20261201-1619.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261201-1619/affiliate_update_20261201-1619.zip",
+   "sha256": "c48f0f6cb47d0a548846d57292d5027b2a3c39b81b4f7864adb15dfc2ba249ca",
+   "size": 865600,
    "mandatory": false,
-   "s": "EbvhqZ5-oXwNxiVZfaPjqa4RKdE3K6vkd6fhwjT1AIf5s-PQNsbLuPkqCbjL5P24Jg7VWd01vChzZnqNKDqIDw"
+   "name": "1.1.1",
+   "s": "tW7uUE2_2Pqn6bNUUYkA2goCNBomB8u0npq1fRWNXnfEZkRV3iYNnwqwwlfupMUhbCinbNAzD3KVK65ONylGCg"
   }
  },
- "updated": 1796111613586
+ "updated": 1796116795474
 }
