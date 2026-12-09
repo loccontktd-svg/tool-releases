@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261209-1456",
-   "notes": "Update 1.1.2: Thêm tab 🔥 SP Hot ngành hàng (+ nút Làm video từ SP hot), sửa lỗi 3 tay/tay xuyên sản phẩm, chọn giọng đọc riêng từng video, chặn thao tác khi video đang chạy (không mất lượt Muse)",
-   "file_name": "affiliate_update_20261209-1456.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-1456/affiliate_update_20261209-1456.zip",
-   "sha256": "2549935a8c8344a4ee8c0e614e6b5e2b7d34d7097e5b8352672da042924320d0",
-   "size": 1016419,
+   "version": "20261209-1511",
+   "notes": "Update 1.1.3: Thêm nút ⬆ Cập nhật ngay ngay trong giao diện (tool tự kiểm tra bản mới 30 phút/lần, không cần tắt mở lại). Gồm toàn bộ nội dung Update 1.1.2",
+   "file_name": "affiliate_update_20261209-1511.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-1511/affiliate_update_20261209-1511.zip",
+   "sha256": "eb8d875e209f079bfb84766d16203cd3ce3cd589d7afcb74c4b22ba0ac5cc908",
+   "size": 1019021,
    "mandatory": false,
-   "name": "1.1.2",
-   "s": "9g92iqDPUZLlJDgI9EoaiFbn-SrR9crJYd6dLmmxY84UUOijFHZRO85pu3KCKHsvlehjlqdrxSUC4_OGgvJJAQ"
+   "name": "1.1.3",
+   "s": "0x0y7KLL44Wvm6bjUXl62EYlJSqfMynFbhdJOwbB0QcjuFiFudUKUSMr8iL0SF2qYE0RO5GtpGcClIVO-rERDA"
   }
  },
- "updated": 1796802989213
+ "updated": 1796803903666
 }
