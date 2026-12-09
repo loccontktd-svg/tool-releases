@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261209-1511",
-   "notes": "Update 1.1.3: Thêm nút ⬆ Cập nhật ngay ngay trong giao diện (tool tự kiểm tra bản mới 30 phút/lần, không cần tắt mở lại). Gồm toàn bộ nội dung Update 1.1.2",
-   "file_name": "affiliate_update_20261209-1511.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-1511/affiliate_update_20261209-1511.zip",
-   "sha256": "eb8d875e209f079bfb84766d16203cd3ce3cd589d7afcb74c4b22ba0ac5cc908",
-   "size": 1019021,
+   "version": "20261209-2127",
+   "notes": "Update 1.1.4: Làm video từ SP Hot: chọn được phong cách (mô-típ), nhân vật/người mẫu, giọng đọc, số cảnh, chữ trên video ngay trong hộp thoại. Sửa lỗi video từ SP Hot không đọc đúng giọng đã chọn",
+   "file_name": "affiliate_update_20261209-2127.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-2127/affiliate_update_20261209-2127.zip",
+   "sha256": "177d5c006a4792096251c5136994112fa396536694bfed28de5b2ed9176c6660",
+   "size": 1019441,
    "mandatory": false,
-   "name": "1.1.3",
-   "s": "0x0y7KLL44Wvm6bjUXl62EYlJSqfMynFbhdJOwbB0QcjuFiFudUKUSMr8iL0SF2qYE0RO5GtpGcClIVO-rERDA"
+   "name": "1.1.4",
+   "s": "tCciksrYUe633P3vmzTNxBvDJUv4Uk5NSrxMWHhUxcM_Ia8w1vk1eU3kvbOSBhh0HbHGCyngf76h5lSvodk_Bw"
   }
  },
- "updated": 1796803903666
+ "updated": 1796826433854
 }
