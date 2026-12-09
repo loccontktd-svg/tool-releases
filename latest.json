@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261201-1619",
-   "notes": "Update 1.1.1: Tạo người mẫu AI đẹp (gpt-image-2, prompt ẩn); AI vẽ mặt chọn Muse/gpt-image-2/người mẫu đẹp; kênh mở bằng profile GenLogin; proxy riêng từng kênh/tài khoản Chrome; đặt tên bản cập nhật",
-   "file_name": "affiliate_update_20261201-1619.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261201-1619/affiliate_update_20261201-1619.zip",
-   "sha256": "c48f0f6cb47d0a548846d57292d5027b2a3c39b81b4f7864adb15dfc2ba249ca",
-   "size": 865600,
+   "version": "20261209-1456",
+   "notes": "Update 1.1.2: Thêm tab 🔥 SP Hot ngành hàng (+ nút Làm video từ SP hot), sửa lỗi 3 tay/tay xuyên sản phẩm, chọn giọng đọc riêng từng video, chặn thao tác khi video đang chạy (không mất lượt Muse)",
+   "file_name": "affiliate_update_20261209-1456.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-1456/affiliate_update_20261209-1456.zip",
+   "sha256": "2549935a8c8344a4ee8c0e614e6b5e2b7d34d7097e5b8352672da042924320d0",
+   "size": 1016419,
    "mandatory": false,
-   "name": "1.1.1",
-   "s": "tW7uUE2_2Pqn6bNUUYkA2goCNBomB8u0npq1fRWNXnfEZkRV3iYNnwqwwlfupMUhbCinbNAzD3KVK65ONylGCg"
+   "name": "1.1.2",
+   "s": "9g92iqDPUZLlJDgI9EoaiFbn-SrR9crJYd6dLmmxY84UUOijFHZRO85pu3KCKHsvlehjlqdrxSUC4_OGgvJJAQ"
   }
  },
- "updated": 1796116795474
+ "updated": 1796802989213
 }
