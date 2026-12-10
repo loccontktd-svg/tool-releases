@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1534",
-   "notes": "Update 1.1.7: Thêm 👗 Lookbook đổi đồ (hook đồ ngủ → Look 1/2/3 đổi đồ theo nhịp nhạc) + 🔥 Nhạc hot TikTok (quét hashtag, xếp hạng, tải nhạc; dùng cho Lookbook và video thường)",
-   "file_name": "affiliate_update_20261210-1534.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1534/affiliate_update_20261210-1534.zip",
-   "sha256": "b28e83ff38904291f76acce0f92b7c2b91e062ef06cdba4e7ac38b894775d150",
-   "size": 1094545,
+   "version": "20261210-1540",
+   "notes": "Update 1.1.8: Thêm nút 👗 Lookbook đổi đồ ở menu bên trái (mở thẳng tab Lookbook)",
+   "file_name": "affiliate_update_20261210-1540.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1540/affiliate_update_20261210-1540.zip",
+   "sha256": "afcbfbbab64b754d85d3baab84a55086a9af02880302bb8e8ca636b3bb3a6e8b",
+   "size": 1094599,
    "mandatory": false,
-   "name": "1.1.7",
-   "s": "-vp9rBB0gLhxNOuuEwJrOMROpx3IZGqv1IMoN7_nG-TJp_gncdarWcXb1JR-ky_undigOd8TsAQnVISaBlf5Cw"
+   "name": "1.1.8",
+   "s": "Nuahhiax81zL-auJqDjYAt5wBal3X9fNsT4vfdCGi6hA4lPLrMxQcaUZdSlP9wWzj1YT0uC_AJ1DezGyp--rCg"
   }
  },
- "updated": 1796891651048
+ "updated": 1796892063859
 }
