@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1447",
-   "notes": "Update 1.1.6: Gói Giọng clone chia nhiều file <2GB (GiongClone_phan1..4): tool tự ghép file model sau khi giải nén",
-   "file_name": "affiliate_update_20261210-1447.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1447/affiliate_update_20261210-1447.zip",
-   "sha256": "ea2f025fba900bb2fd7e006d48653106513f98eefd59e855398f356e1aca1fca",
-   "size": 1021587,
+   "version": "20261210-1534",
+   "notes": "Update 1.1.7: Thêm 👗 Lookbook đổi đồ (hook đồ ngủ → Look 1/2/3 đổi đồ theo nhịp nhạc) + 🔥 Nhạc hot TikTok (quét hashtag, xếp hạng, tải nhạc; dùng cho Lookbook và video thường)",
+   "file_name": "affiliate_update_20261210-1534.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1534/affiliate_update_20261210-1534.zip",
+   "sha256": "b28e83ff38904291f76acce0f92b7c2b91e062ef06cdba4e7ac38b894775d150",
+   "size": 1094545,
    "mandatory": false,
-   "name": "1.1.6",
-   "s": "x8PHf1i0C3e3KuPuj_udRXZgXwdOIlFC8Ka4syuSDZdYNTfZxKfz8mntsOmZf7mnOIemOXlkMf6OWyP9YgtuDw"
+   "name": "1.1.7",
+   "s": "-vp9rBB0gLhxNOuuEwJrOMROpx3IZGqv1IMoN7_nG-TJp_gncdarWcXb1JR-ky_undigOd8TsAQnVISaBlf5Cw"
   }
  },
- "updated": 1796888884449
+ "updated": 1796891651048
 }
