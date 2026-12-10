@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1540",
-   "notes": "Update 1.1.8: Thêm nút 👗 Lookbook đổi đồ ở menu bên trái (mở thẳng tab Lookbook)",
-   "file_name": "affiliate_update_20261210-1540.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1540/affiliate_update_20261210-1540.zip",
-   "sha256": "afcbfbbab64b754d85d3baab84a55086a9af02880302bb8e8ca636b3bb3a6e8b",
-   "size": 1094599,
+   "version": "20261210-1557",
+   "notes": "Update 1.1.9: Lookbook: giữ nguyên kiểu tóc người mẫu ở mọi look (không tự buộc/búi tóc), bỏ quần áo trong mô tả người mẫu",
+   "file_name": "affiliate_update_20261210-1557.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1557/affiliate_update_20261210-1557.zip",
+   "sha256": "c217d761f8320cabf9fb64f2f816e013372fbaaedd8fdb192ec132dbc8acb1f2",
+   "size": 1096022,
    "mandatory": false,
-   "name": "1.1.8",
-   "s": "Nuahhiax81zL-auJqDjYAt5wBal3X9fNsT4vfdCGi6hA4lPLrMxQcaUZdSlP9wWzj1YT0uC_AJ1DezGyp--rCg"
+   "name": "1.1.9",
+   "s": "OYhdj2EMaPrgzVV_P6OifNwxlz98UkIfGFY5n1L8JSZd5lVjQE1tHXgIpofemHPC8OlnQ1KQuaexo0T5MKrqCw"
   }
  },
- "updated": 1796892063859
+ "updated": 1796893057847
 }
