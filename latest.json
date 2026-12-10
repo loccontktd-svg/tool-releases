@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1557",
-   "notes": "Update 1.1.9: Lookbook: giữ nguyên kiểu tóc người mẫu ở mọi look (không tự buộc/búi tóc), bỏ quần áo trong mô tả người mẫu",
-   "file_name": "affiliate_update_20261210-1557.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1557/affiliate_update_20261210-1557.zip",
-   "sha256": "c217d761f8320cabf9fb64f2f816e013372fbaaedd8fdb192ec132dbc8acb1f2",
-   "size": 1096022,
+   "version": "20261210-1622",
+   "notes": "Update 1.1.10: Lookbook: người mẫu đứng tại chỗ khi nhảy (không bước tới máy quay, luôn thấy toàn thân)",
+   "file_name": "affiliate_update_20261210-1622.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1622/affiliate_update_20261210-1622.zip",
+   "sha256": "4c66743f70d12d05659b52745a6e3d55311997469a07acda37505ee2c25eb473",
+   "size": 1096143,
    "mandatory": false,
-   "name": "1.1.9",
-   "s": "OYhdj2EMaPrgzVV_P6OifNwxlz98UkIfGFY5n1L8JSZd5lVjQE1tHXgIpofemHPC8OlnQ1KQuaexo0T5MKrqCw"
+   "name": "1.1.10",
+   "s": "BQXkbDRYRvR0hBCNRWNNZoQVPt9tXPSlXnwD_OpkPa4BJ7FBhGscIstT62EmX6VFWxG8elN7oASiWNq3bYg0AQ"
   }
  },
- "updated": 1796893057847
+ "updated": 1796894540246
 }
