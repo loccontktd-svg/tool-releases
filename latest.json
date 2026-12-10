@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261209-2127",
-   "notes": "Update 1.1.4: Làm video từ SP Hot: chọn được phong cách (mô-típ), nhân vật/người mẫu, giọng đọc, số cảnh, chữ trên video ngay trong hộp thoại. Sửa lỗi video từ SP Hot không đọc đúng giọng đã chọn",
-   "file_name": "affiliate_update_20261209-2127.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261209-2127/affiliate_update_20261209-2127.zip",
-   "sha256": "177d5c006a4792096251c5136994112fa396536694bfed28de5b2ed9176c6660",
-   "size": 1019441,
+   "version": "20261210-1139",
+   "notes": "Update 1.1.5: Hỗ trợ gói Giọng clone (OmniVoice) cho máy khách: giải nén GiongClone.zip vào thư mục tool là dùng được",
+   "file_name": "affiliate_update_20261210-1139.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1139/affiliate_update_20261210-1139.zip",
+   "sha256": "8ea24f07c2d859d958533039e40189d00b60120326b1ca923821e940fe960157",
+   "size": 1020010,
    "mandatory": false,
-   "name": "1.1.4",
-   "s": "tCciksrYUe633P3vmzTNxBvDJUv4Uk5NSrxMWHhUxcM_Ia8w1vk1eU3kvbOSBhh0HbHGCyngf76h5lSvodk_Bw"
+   "name": "1.1.5",
+   "s": "uFgOy1XK9o1Ime5ynQp79mJFS4j1KH3Zs5EYoDNGG0EJT4PIuPGMSIgJH8OHN2HvRkOVZSfsNdwy8jjYxYI6Dg"
   }
  },
- "updated": 1796826433854
+ "updated": 1796877596315
 }
