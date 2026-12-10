@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1139",
-   "notes": "Update 1.1.5: Hỗ trợ gói Giọng clone (OmniVoice) cho máy khách: giải nén GiongClone.zip vào thư mục tool là dùng được",
-   "file_name": "affiliate_update_20261210-1139.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1139/affiliate_update_20261210-1139.zip",
-   "sha256": "8ea24f07c2d859d958533039e40189d00b60120326b1ca923821e940fe960157",
-   "size": 1020010,
+   "version": "20261210-1447",
+   "notes": "Update 1.1.6: Gói Giọng clone chia nhiều file <2GB (GiongClone_phan1..4): tool tự ghép file model sau khi giải nén",
+   "file_name": "affiliate_update_20261210-1447.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1447/affiliate_update_20261210-1447.zip",
+   "sha256": "ea2f025fba900bb2fd7e006d48653106513f98eefd59e855398f356e1aca1fca",
+   "size": 1021587,
    "mandatory": false,
-   "name": "1.1.5",
-   "s": "uFgOy1XK9o1Ime5ynQp79mJFS4j1KH3Zs5EYoDNGG0EJT4PIuPGMSIgJH8OHN2HvRkOVZSfsNdwy8jjYxYI6Dg"
+   "name": "1.1.6",
+   "s": "x8PHf1i0C3e3KuPuj_udRXZgXwdOIlFC8Ka4syuSDZdYNTfZxKfz8mntsOmZf7mnOIemOXlkMf6OWyP9YgtuDw"
   }
  },
- "updated": 1796877596315
+ "updated": 1796888884449
 }
