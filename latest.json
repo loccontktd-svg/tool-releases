@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261230-1542",
-   "notes": "Update 1.1.11: Viết kịch bản bằng tài khoản Claude của chính bạn (dán khoá API ở Cài đặt). Tool không còn dùng Claude Code trên máy: ai đang dùng cần nhập khoá API Claude, APIZ hoặc Gemini. Thêm đăng bài qua API Meta, Agent đăng bài hằng ngày, học kênh mẫu, Lookbook Mặc đồ/Phối đồ.",
-   "file_name": "affiliate_update_20261230-1542.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261230-1542/affiliate_update_20261230-1542.zip",
-   "sha256": "e66ea412a9ac14604d99b27850b2e153002c1cf33509c4050dd01ba9271e07b8",
-   "size": 1143339,
+   "version": "20261230-1556",
+   "notes": "Update 1.1.12: Tạo video từ link AliExpress: tự lấy tên, giá, ảnh và mô tả sản phẩm.",
+   "file_name": "affiliate_update_20261230-1556.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261230-1556/affiliate_update_20261230-1556.zip",
+   "sha256": "d0bde3a9e72385145e7d3b5f04ade3c1eab528b38750958c1af542ada06baf42",
+   "size": 1147522,
    "mandatory": false,
-   "name": "1.1.11",
-   "s": "-GHfqGZpATEtztgDkAThsi4zYwyr9q_RMeCF5m88d42tJPphNATBBykCB2sKfV7kM2MtJGdI2_kF9cGD3z4tDg"
+   "name": "1.1.12",
+   "s": "Wr85i3oTVSeiRPweHJmO3a9PUXDH0I5M1_lD03-2zvzTXGWyqXOck6-Sk6j49rqBCkWkd4TbCJkcepIBxrQACw"
   }
  },
- "updated": 1798620180823
+ "updated": 1798620982614
 }
