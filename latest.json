@@ -2,16 +2,16 @@
  "v": 1,
  "tools": {
   "affiliate": {
-   "version": "20261210-1622",
-   "notes": "Update 1.1.10: Lookbook: người mẫu đứng tại chỗ khi nhảy (không bước tới máy quay, luôn thấy toàn thân)",
-   "file_name": "affiliate_update_20261210-1622.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261210-1622/affiliate_update_20261210-1622.zip",
-   "sha256": "4c66743f70d12d05659b52745a6e3d55311997469a07acda37505ee2c25eb473",
-   "size": 1096143,
+   "version": "20261230-1542",
+   "notes": "Update 1.1.11: Viết kịch bản bằng tài khoản Claude của chính bạn (dán khoá API ở Cài đặt). Tool không còn dùng Claude Code trên máy: ai đang dùng cần nhập khoá API Claude, APIZ hoặc Gemini. Thêm đăng bài qua API Meta, Agent đăng bài hằng ngày, học kênh mẫu, Lookbook Mặc đồ/Phối đồ.",
+   "file_name": "affiliate_update_20261230-1542.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/affiliate-v20261230-1542/affiliate_update_20261230-1542.zip",
+   "sha256": "e66ea412a9ac14604d99b27850b2e153002c1cf33509c4050dd01ba9271e07b8",
+   "size": 1143339,
    "mandatory": false,
-   "name": "1.1.10",
-   "s": "BQXkbDRYRvR0hBCNRWNNZoQVPt9tXPSlXnwD_OpkPa4BJ7FBhGscIstT62EmX6VFWxG8elN7oASiWNq3bYg0AQ"
+   "name": "1.1.11",
+   "s": "-GHfqGZpATEtztgDkAThsi4zYwyr9q_RMeCF5m88d42tJPphNATBBykCB2sKfV7kM2MtJGdI2_kF9cGD3z4tDg"
   }
  },
- "updated": 1796894540246
+ "updated": 1798620180823
 }
