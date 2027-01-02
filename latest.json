@@ -13,16 +13,16 @@
    "s": "Wr85i3oTVSeiRPweHJmO3a9PUXDH0I5M1_lD03-2zvzTXGWyqXOck6-Sk6j49rqBCkWkd4TbCJkcepIBxrQACw"
   },
   "ssultoon": {
-   "version": "20270102-1510",
-   "notes": "Update 1.0.0: Bản phát hành đầu tiên",
-   "file_name": "ssultoon_update_20270102-1510.zip",
-   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/ssultoon-v20270102-1510/ssultoon_update_20270102-1510.zip",
-   "sha256": "03e9693acd14997b1cd32ea92909638fbfd2c337c323341f4a6a85f1116a6ec5",
-   "size": 8433443,
+   "version": "20270102-1535",
+   "notes": "Update 1.1.0: Thêm Drama AI người thật (Google Flow)",
+   "file_name": "ssultoon_update_20270102-1535.zip",
+   "url": "https://github.com/loccontktd-svg/tool-releases/releases/download/ssultoon-v20270102-1535/ssultoon_update_20270102-1535.zip",
+   "sha256": "0aaf2a51c1597c97d9495399251ff065f3d8ab8359df589a24856c7a718ac0c6",
+   "size": 8538559,
    "mandatory": false,
-   "name": "1.0.0",
-   "s": "wZjv3m-YNQYkNiga55yVTXGpGXLueqFmqJyakuQ3YIED0kZ4qr-ngxGRfmBY64JADitAqz_r7MZzo94kahq4DQ"
+   "name": "1.1.0",
+   "s": "fyjFimx-ay7sXPQFCD4rUsK4QhdNdn-Phuw2EVx4QSm9JaSuX9RyjwuktGLDnq7usfm-w0w4UmVcV-By9SPjDA"
   }
  },
- "updated": 1798877537680
+ "updated": 1798879068442
 }
